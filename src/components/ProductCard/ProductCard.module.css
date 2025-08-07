@@ -82,24 +82,3 @@
   color: #ffc107;
 }
 
-/* Responsividade
-@media (max-width: 768px) {
-  .products {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 16px;
-  }
-  
-  .productCard {
-    margin: 0;
-    padding: 16px;
-    max-width: 100%;
-  }
-  
-  .productTitle {
-    font-size: 1.1rem;
-  }
-  
-  .productPrice {
-    font-size: 1.3rem;
-  } */
