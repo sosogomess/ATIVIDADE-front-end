@@ -12,7 +12,6 @@ const products = [
     },
     category: "smartphones",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=300&h=200&fit=crop",
@@ -26,21 +25,19 @@ const products = [
     },
     category: "smartphones",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
     title: "MacBook Pro 14 M3 Pro 18GB",
     price: "R$ 15.999,00",
     description:
-      "O Performance profissional com chip M3 Pro, tela Liquid Retina XDR e bateria de longa duração",
+      "Performance profissional com chip M3 Pro, tela Liquid Retina XDR e bateria de longa duração",
     rating: {
       stars: "⭐⭐⭐⭐⭐",
-      reviews: 2.156,
+      reviews: 2156,
     },
     category: "laptops",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
@@ -54,7 +51,6 @@ const products = [
     },
     category: "laptops",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
@@ -64,11 +60,10 @@ const products = [
       "O tablet mais poderoso do mundo com chip M2, tela Liquid Retina XDR e suporte ao Apple Pencil.",
     rating: {
       stars: "⭐⭐⭐⭐⭐",
-      reviews: 1.876,
+      reviews: 1876,
     },
     category: "tablets",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
@@ -82,7 +77,6 @@ const products = [
     },
     category: "tablets",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
@@ -92,25 +86,23 @@ const products = [
       "Fones sem fio com cancelamento ativo de ruído, áudio espacial e até 30h de bateria.",
     rating: {
       stars: "⭐⭐⭐⭐⭐",
-      reviews: 3.421,
+      reviews: 3421,
     },
     category: "acessorios",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
     title: "Apple Watch Series 9 GPS 45mm",
     price: "R$ 4.299,00",
     description:
-      "Smartwatch mais avançado com chip S9, Double Tap, monitoramento de  saúde completo",
+      "Smartwatch mais avançado com chip S9, Double Tap, monitoramento de saúde completo",
     rating: {
       stars: "⭐⭐⭐⭐⭐",
-      reviews:  2.187,
+      reviews: 2187,
     },
     category: "acessorios",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
@@ -120,11 +112,10 @@ const products = [
       "Carregamento sem fio rápido e seguro para iPhone, alinhamento magnético perfeito.",
     rating: {
       stars: "⭐⭐⭐⭐⭐",
-      reviews:  876,
+      reviews: 876,
     },
     category: "acessorios",
   },
-
   {
     image:
       "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=300&h=200&fit=crop",
@@ -134,8 +125,10 @@ const products = [
       "Smartphone premium com câmeras Leica, carregamento ultra-rápido 120W e tela AMOLED",
     rating: {
       stars: "⭐⭐⭐⭐⭐",
-      reviews:   654,
+      reviews: 654,
     },
     category: "smartphones",
   },
 ];
+
+export default products;

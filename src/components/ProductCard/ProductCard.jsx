@@ -29,8 +29,8 @@ export default function ProductCard({
         width={400}
         height={300}
       />
-      <h4 className={styles.product-title}>{titleExibido}</h4>
-      <p className={styles.product-price}>{priceExibido}</p>
+      <h4 className={styles.productTitle}>{titleExibido}</h4>
+      <p className={styles.productPrice}>{priceExibido}</p>
       <p className={styles.productDescription}>{descriptionExibida}</p>
       <p className={styles.productRating}>{ratingExibida}</p>
       <p className={styles.productCategory}>{categoryExibida}</p>
